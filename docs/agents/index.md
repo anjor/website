@@ -16,6 +16,7 @@ The posts below are grouped by what they teach. For the physics itself, see the 
 - **[The Autonomy Gradient](../writing/posts/autonomy-gradient.md)**: what AI can and can't do across research tasks
 - **[AI as the Undergrad Researcher](../writing/posts/ai-undergrad-researcher.md)**: how the spring study ran, with AI doing the undergraduate-level research work. Written before the study was closed.
 - **[The Boundaries of Delegation](../writing/posts/boundaries-of-delegation.md)**: what I hand over to AI in research, one year on
+- **[From a loop to a lab](../writing/posts/from-a-loop-to-a-lab.md)**: labstack, a Claude Code plugin that runs research the way a professor works with a grad student
 
 ## Writing and thinking with an agent
 
